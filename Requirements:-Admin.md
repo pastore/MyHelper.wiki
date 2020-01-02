@@ -8,3 +8,5 @@ We will focus on the following set of requirements while designing the Admin Pan
 3. The user should have the possibility to add new tags.
 4. The user should not have the possibility to save empty tags.
 5. The user should not have the possibility to save tags with a whitespace at the start or the end.
+6. The user should have the possibility to search the tags by name.
+7. The user should have the possibility to view the tags by pages.
